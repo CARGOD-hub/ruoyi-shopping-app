@@ -1,0 +1,1582 @@
+Application Version: 3.9.2
+Spring Boot Version: 4.0.6
+////////////////////////////////////////////////////////////////////
+//                          _ooOoo_                               //
+//                         o8888888o                              //
+//                         88" . "88                              //
+//                         (| ^_^ |)                              //
+//                         O\  =  /O                              //
+//                      ____/`---'\____                           //
+//                    .'  \\|     |//  `.                         //
+//                   /  \\|||  :  |||//  \                        //
+//                  /  _||||| -:- |||||-  \                       //
+//                  |   | \\\  -  /// |   |                       //
+//                  | \_|  ''\---/''  |   |                       //
+//                  \  .-\__  `-`  ___/-. /                       //
+//                ___`. .'  /--.--\  `. . ___                     //
+//              ."" '<  `.___\_<|>_/___.'  >'"".                  //
+//            | | :  `- \`.;`\ _ /`;.`/ - ` : | |                 //
+//            \  \ `-.   \_ __\ /__ _/   .-` /  /                 //
+//      ========`-.____`-.___\_____/___.-`____.-'========         //
+//                           `=---='                              //
+//      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^        //
+//             ���汣��       ����崻�      ����BUG               //
+////////////////////////////////////////////////////////////////////
+10:42:09.404 [background-preinit] INFO  o.h.v.i.util.Version - [<clinit>,18] - HV000001: Hibernate Validator 9.0.1.Final
+10:42:09.582 [main] INFO  c.r.RuoYiApplication - [logStarting,54] - Starting RuoYiApplication using Java 21.0.11 with PID 20052 (D:\daily-homework-master\daily-homework-master\ruoyi-admin\target\ruoyi-admin.jar started by 19561 in D:\daily-homework-master\daily-homework-master\ruoyi-admin\target)
+10:42:09.588 [main] DEBUG c.r.RuoYiApplication - [logStarting,55] - Running with Spring Boot v4.0.6, Spring v7.0.7
+10:42:09.592 [main] INFO  c.r.RuoYiApplication - [logStartupProfileInfo,658] - The following 1 profile is active: "druid"
+10:42:18.020 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Initializing ProtocolHandler ["http-nio-8080"]
+10:42:18.039 [main] INFO  o.a.c.c.StandardService - [log,168] - Starting service [Tomcat]
+10:42:18.041 [main] INFO  o.a.c.c.StandardEngine - [log,168] - Starting Servlet engine: [Apache Tomcat/11.0.21]
+10:42:20.569 [main] DEBUG c.r.f.s.f.JwtAuthenticationTokenFilter - [init,236] - Filter 'jwtAuthenticationTokenFilter' configured for use
+10:42:22.258 [main] INFO  c.a.d.p.DruidDataSource - [init,865] - {dataSource-1} inited
+10:42:24.921 [main] DEBUG c.r.s.m.S.selectConfigList - [debug,135] - ==>  Preparing: select config_id, config_name, config_key, config_value, config_type, create_by, create_time, update_by, update_time, remark from sys_config
+10:42:25.667 [main] DEBUG c.r.s.m.S.selectConfigList - [debug,135] - ==> Parameters: 
+10:42:25.735 [main] DEBUG c.r.s.m.S.selectConfigList - [debug,135] - <==      Total: 5
+10:42:33.167 [main] DEBUG c.r.s.m.S.selectDictDataList - [debug,135] - ==>  Preparing: select dict_code, dict_sort, dict_label, dict_value, dict_type, css_class, list_class, is_default, status, create_by, create_time, remark from sys_dict_data WHERE status = ? order by dict_sort asc
+10:42:33.238 [main] DEBUG c.r.s.m.S.selectDictDataList - [debug,135] - ==> Parameters: 0(String)
+10:42:33.276 [main] DEBUG c.r.s.m.S.selectDictDataList - [debug,135] - <==      Total: 29
+10:42:34.190 [main] INFO  o.q.c.SchedulerSignalerImpl - [<init>,62] - Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+10:42:34.192 [main] INFO  o.q.c.QuartzScheduler - [<init>,224] - Quartz Scheduler v2.5.2 created.
+10:42:34.201 [main] INFO  o.q.s.RAMJobStore - [initialize,152] - RAMJobStore initialized.
+10:42:34.206 [main] INFO  o.q.c.QuartzScheduler - [initialize,289] - Scheduler meta-data: Quartz Scheduler (v2.5.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+10:42:34.209 [main] INFO  o.q.c.QuartzScheduler - [setJobFactory,2250] - JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@128579a6
+10:42:34.251 [main] DEBUG c.r.q.m.S.selectJobAll - [debug,135] - ==>  Preparing: select job_id, job_name, job_group, invoke_target, cron_expression, misfire_policy, concurrent, status, create_by, create_time, update_by, update_time, remark from sys_job
+10:42:34.256 [main] DEBUG c.r.q.m.S.selectJobAll - [debug,135] - ==> Parameters: 
+10:42:34.272 [main] DEBUG c.r.q.m.S.selectJobAll - [debug,135] - <==      Total: 3
+10:42:38.025 [main] INFO  o.a.c.h.Http11NioProtocol - [log,168] - Starting ProtocolHandler ["http-nio-8080"]
+10:42:38.241 [main] INFO  o.q.c.QuartzScheduler - [start,541] - Scheduler quartzScheduler_$_NON_CLUSTERED started.
+10:42:38.281 [main] INFO  c.r.RuoYiApplication - [logStarted,60] - Started RuoYiApplication in 30.159 seconds (process running for 33.15)
+10:42:38.295 [main] WARN  o.s.c.e.SpringDocAppInitializer - [init,83] - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+(????)??  ���������ɹ�   ?(??`?)?  
+ .-------.       ____     __        
+ |  _ _   \      \   \   /  /    
+ | ( ' )  |       \  _. /  '       
+ |(_ o _) /        _( )_ .'         
+ | (_,_).' __  ___(_ o _)'          
+ |  |\ \  |  ||   |(_,_)'         
+ |  | \ `'   /|   `-'  /           
+ |  |  \    /  \      /           
+ ''-'   `'-'    `-..-'              
+10:42:38.866 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[.[/] - [log,168] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+10:42:57.556 [schedule-pool-1] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Error][验证码已失效]
+10:42:57.559 [http-nio-8080-exec-4] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleRuntimeException,100] - 请求地址'/login',发生未知异常.
+com.ruoyi.common.exception.user.CaptchaExpireException: 验证码已失效
+	at com.ruoyi.framework.web.service.SysLoginService.validateCaptcha(SysLoginService.java:120)
+	at com.ruoyi.framework.web.service.SysLoginService.login(SysLoginService.java:66)
+	at com.ruoyi.web.controller.system.SysLoginController.login(SysLoginController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+10:42:57.853 [schedule-pool-1] INFO  n.b.p.u.u.YauaaVersion - [logVersion,104] - Yauaa 8.1.1 (v8.1.1 @ 2026-03-20T07:34:20Z)
+10:42:58.229 [schedule-pool-1] INFO  n.b.p.u.c.ConfigLoader - [loadResources,309] - - Loaded 122 files in  354 ms using expression: classpath*:UserAgents/**/*.yaml
+10:43:00.570 [schedule-pool-1] INFO  n.b.p.u.a.UserAgentStringMatchMaker - [finalizeLoadingRules,282] - Building all needed matchers for the requested 11 fields.
+10:43:00.770 [schedule-pool-1] INFO  n.b.p.u.a.UserAgentStringMatchMaker - [initializeMatchers,336] - Initializing Analyzer data structures
+10:43:03.562 [schedule-pool-1] INFO  n.b.p.u.a.UserAgentStringMatchMaker - [initializeMatchers,347] - Built in 2788 msec : Hashmap 199731, Ranges map:3004
+10:43:03.969 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - ==>  Preparing: insert into sys_logininfor (user_name, status, ipaddr, login_location, browser, os, msg, login_time) values (?, ?, ?, ?, ?, ?, ?, sysdate())
+10:43:04.488 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - ==> Parameters: admin(String), 1(String), 127.0.0.1(String), 内网IP(String), WindowsPowerShell 5.1.26100.8737(String), Windows 10.0(String), 验证码已失效(String)
+10:43:04.508 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - <==    Updates: 1
+10:43:15.987 [http-nio-8080-exec-2] ERROR c.r.f.w.s.TokenService - [getLoginUser,80] - 获取用户信息异常'JWT strings must contain exactly 2 period characters. Found: 0'
+10:43:32.920 [http-nio-8080-exec-7] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleRuntimeException,100] - 请求地址'/login',发生未知异常.
+com.ruoyi.common.exception.user.CaptchaExpireException: 验证码已失效
+	at com.ruoyi.framework.web.service.SysLoginService.validateCaptcha(SysLoginService.java:120)
+	at com.ruoyi.framework.web.service.SysLoginService.login(SysLoginService.java:66)
+	at com.ruoyi.web.controller.system.SysLoginController.login(SysLoginController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+10:43:32.938 [schedule-pool-1] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Error][验证码已失效]
+10:43:32.942 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - ==>  Preparing: insert into sys_logininfor (user_name, status, ipaddr, login_location, browser, os, msg, login_time) values (?, ?, ?, ?, ?, ?, ?, sysdate())
+10:43:32.946 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - ==> Parameters: admin(String), 1(String), 127.0.0.1(String), 内网IP(String), WindowsPowerShell 5.1.26100.8737(String), Windows 10.0(String), 验证码已失效(String)
+10:43:32.953 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - <==    Updates: 1
+10:43:33.112 [http-nio-8080-exec-11] ERROR c.r.f.w.s.TokenService - [getLoginUser,80] - 获取用户信息异常'JWT strings must contain exactly 2 period characters. Found: 0'
+10:43:47.147 [http-nio-8080-exec-10] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleRuntimeException,100] - 请求地址'/login',发生未知异常.
+com.ruoyi.common.exception.user.CaptchaExpireException: 验证码已失效
+	at com.ruoyi.framework.web.service.SysLoginService.validateCaptcha(SysLoginService.java:120)
+	at com.ruoyi.framework.web.service.SysLoginService.login(SysLoginService.java:66)
+	at com.ruoyi.web.controller.system.SysLoginController.login(SysLoginController.java:61)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+10:43:47.156 [schedule-pool-2] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Error][验证码已失效]
+10:43:47.158 [schedule-pool-2] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - ==>  Preparing: insert into sys_logininfor (user_name, status, ipaddr, login_location, browser, os, msg, login_time) values (?, ?, ?, ?, ?, ?, ?, sysdate())
+10:43:47.163 [schedule-pool-2] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - ==> Parameters: admin(String), 1(String), 127.0.0.1(String), 内网IP(String), WindowsPowerShell 5.1.26100.8737(String), Windows 10.0(String), 验证码已失效(String)
+10:43:47.172 [schedule-pool-2] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - <==    Updates: 1
+10:44:47.114 [http-nio-8080-exec-19] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - ==>  Preparing: select u.user_id, u.dept_id, u.user_name, u.nick_name, u.email, u.avatar, u.phonenumber, u.password, u.sex, u.status, u.del_flag, u.login_ip, u.login_date, u.pwd_update_date, u.create_by, u.create_time, u.update_by, u.update_time, u.remark, d.dept_id, d.parent_id, d.ancestors, d.dept_name, d.order_num, d.leader, d.status as dept_status, r.role_id, r.role_name, r.role_key, r.role_sort, r.data_scope, r.status as role_status from sys_user u left join sys_dept d on u.dept_id = d.dept_id left join sys_user_role ur on u.user_id = ur.user_id left join sys_role r on r.role_id = ur.role_id where u.user_name = ? and u.del_flag = '0'
+10:44:47.177 [http-nio-8080-exec-19] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - ==> Parameters: 13937787556(String)
+10:44:47.237 [http-nio-8080-exec-19] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - <==      Total: 1
+10:44:55.081 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - ==>  Preparing: select u.user_id, u.dept_id, u.user_name, u.nick_name, u.email, u.avatar, u.phonenumber, u.password, u.sex, u.status, u.del_flag, u.login_ip, u.login_date, u.pwd_update_date, u.create_by, u.create_time, u.update_by, u.update_time, u.remark, d.dept_id, d.parent_id, d.ancestors, d.dept_name, d.order_num, d.leader, d.status as dept_status, r.role_id, r.role_name, r.role_key, r.role_sort, r.data_scope, r.status as role_status from sys_user u left join sys_dept d on u.dept_id = d.dept_id left join sys_user_role ur on u.user_id = ur.user_id left join sys_role r on r.role_id = ur.role_id where u.user_name = ? and u.del_flag = '0'
+10:44:55.087 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - ==> Parameters: 13937787556(String)
+10:44:55.098 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - <==      Total: 1
+10:44:55.107 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.selectMenuPermsByRoleId - [debug,135] - ==>  Preparing: select distinct m.perms from sys_menu m left join sys_role_menu rm on m.menu_id = rm.menu_id where m.status = '0' and rm.role_id = ?
+10:44:55.118 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.selectMenuPermsByRoleId - [debug,135] - ==> Parameters: 2(Long)
+10:44:55.147 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.selectMenuPermsByRoleId - [debug,135] - <==      Total: 80
+10:44:55.172 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.updateLoginInfo - [debug,135] - ==>  Preparing: update sys_user set login_ip = ?, login_date = ? where user_id = ?
+10:44:55.191 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.updateLoginInfo - [debug,135] - ==> Parameters: 127.0.0.1(String), 2026-07-14 10:44:55.158(Timestamp), 3(Long)
+10:44:55.220 [http-nio-8080-exec-13] DEBUG c.r.s.m.S.updateLoginInfo - [debug,135] - <==    Updates: 1
+10:44:57.840 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+10:44:57.842 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+10:44:57.842 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+10:44:57.847 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+10:44:57.847 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+10:44:57.848 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+10:44:57.855 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+10:44:57.855 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+10:44:57.856 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+10:44:57.865 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+10:44:57.866 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+10:44:57.866 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+10:44:57.883 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+10:44:57.883 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+10:44:57.883 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+10:44:57.893 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+10:44:57.895 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+10:44:57.898 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+10:44:58.117 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+10:44:58.117 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+10:44:58.119 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+10:44:58.122 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+10:44:58.122 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+10:44:58.123 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+10:44:58.127 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+10:44:58.127 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+10:44:58.127 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+10:44:58.130 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+10:44:58.130 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+10:44:58.131 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+10:44:58.134 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+10:44:58.135 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+10:44:58.135 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+10:44:58.143 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+10:44:58.143 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+10:44:58.143 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+10:45:00.761 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+10:45:00.774 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+10:45:00.792 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 3
+10:45:00.822 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+10:45:00.827 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+10:45:00.838 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 3
+10:51:27.421 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==>  Preparing: select config_id, config_name, config_key, config_value, config_type, create_by, create_time, update_by, update_time, remark from sys_config WHERE config_key = ?
+10:51:27.430 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==> Parameters: sys.login.blackIPList(String)
+10:51:27.436 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.selectConfig - [debug,135] - <==      Total: 0
+10:51:27.836 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - ==>  Preparing: select u.user_id, u.dept_id, u.user_name, u.nick_name, u.email, u.avatar, u.phonenumber, u.password, u.sex, u.status, u.del_flag, u.login_ip, u.login_date, u.pwd_update_date, u.create_by, u.create_time, u.update_by, u.update_time, u.remark, d.dept_id, d.parent_id, d.ancestors, d.dept_name, d.order_num, d.leader, d.status as dept_status, r.role_id, r.role_name, r.role_key, r.role_sort, r.data_scope, r.status as role_status from sys_user u left join sys_dept d on u.dept_id = d.dept_id left join sys_user_role ur on u.user_id = ur.user_id left join sys_role r on r.role_id = ur.role_id where u.user_name = ? and u.del_flag = '0'
+10:51:27.844 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - ==> Parameters: admin(String)
+10:51:27.854 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - <==      Total: 1
+10:51:28.551 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.updateLoginInfo - [debug,135] - ==>  Preparing: update sys_user set login_ip = ?, login_date = ? where user_id = ?
+10:51:28.559 [schedule-pool-1] INFO  sys-user - [run,55] - [127.0.0.1]内网IP[admin][Success][登录成功]
+10:51:28.559 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.updateLoginInfo - [debug,135] - ==> Parameters: 127.0.0.1(String), 2026-07-14 10:51:28.55(Timestamp), 1(Long)
+10:51:28.574 [http-nio-8080-exec-31] DEBUG c.r.s.m.S.updateLoginInfo - [debug,135] - <==    Updates: 1
+10:51:28.601 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - ==>  Preparing: insert into sys_logininfor (user_name, status, ipaddr, login_location, browser, os, msg, login_time) values (?, ?, ?, ?, ?, ?, ?, sysdate())
+10:51:28.609 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - ==> Parameters: admin(String), 0(String), 127.0.0.1(String), 内网IP(String), Edge 150(String), Windows >=10(String), 登录成功(String)
+10:51:28.626 [schedule-pool-1] DEBUG c.r.s.m.S.insertLogininfor - [debug,135] - <==    Updates: 1
+10:51:28.681 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==>  Preparing: select config_id, config_name, config_key, config_value, config_type, create_by, create_time, update_by, update_time, remark from sys_config WHERE config_key = ?
+10:51:28.684 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==> Parameters: sys.account.chrtype(String)
+10:51:28.691 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - <==      Total: 0
+10:51:28.696 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==>  Preparing: select config_id, config_name, config_key, config_value, config_type, create_by, create_time, update_by, update_time, remark from sys_config WHERE config_key = ?
+10:51:28.699 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==> Parameters: sys.account.initPasswordModify(String)
+10:51:28.703 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - <==      Total: 0
+10:51:28.708 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==>  Preparing: select config_id, config_name, config_key, config_value, config_type, create_by, create_time, update_by, update_time, remark from sys_config WHERE config_key = ?
+10:51:28.712 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==> Parameters: sys.account.passwordValidateDays(String)
+10:51:28.716 [http-nio-8080-exec-32] DEBUG c.r.s.m.S.selectConfig - [debug,135] - <==      Total: 0
+10:51:28.805 [http-nio-8080-exec-33] DEBUG c.r.s.m.S.selectMenuTreeAll - [debug,135] - ==>  Preparing: select distinct m.menu_id, m.parent_id, m.menu_name, m.path, m.component, m.`query`, m.route_name, m.visible, m.status, ifnull(m.perms,'') as perms, m.is_frame, m.is_cache, m.menu_type, m.icon, m.order_num, m.create_time from sys_menu m where m.menu_type in ('M', 'C') and m.status = 0 order by m.parent_id, m.order_num
+10:51:28.812 [http-nio-8080-exec-33] DEBUG c.r.s.m.S.selectMenuTreeAll - [debug,135] - ==> Parameters: 
+10:51:28.847 [http-nio-8080-exec-33] DEBUG c.r.s.m.S.selectMenuTreeAll - [debug,135] - <==      Total: 33
+10:51:29.595 [http-nio-8080-exec-34] DEBUG c.r.s.m.S.selectNoticeListWithReadStatus - [debug,135] - ==>  Preparing: select n.notice_id as noticeId, n.notice_title as noticeTitle, n.notice_type as noticeType, n.status, n.create_by as createBy, n.create_time as createTime, case when r.notice_id is not null then true else false end as isRead from sys_notice n left join sys_notice_read r on r.notice_id = n.notice_id and r.user_id = ? where n.status = '0' order by n.notice_id desc limit ?
+10:51:29.604 [http-nio-8080-exec-34] DEBUG c.r.s.m.S.selectNoticeListWithReadStatus - [debug,135] - ==> Parameters: 1(Long), 5(Integer)
+10:51:29.621 [http-nio-8080-exec-34] DEBUG c.r.s.m.S.selectNoticeListWithReadStatus - [debug,135] - <==      Total: 2
+10:51:33.547 [http-nio-8080-exec-35] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_cart
+10:51:33.554 [http-nio-8080-exec-35] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - ==> Parameters: 
+10:51:33.563 [http-nio-8080-exec-35] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - <==      Total: 1
+10:51:33.569 [http-nio-8080-exec-35] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart LIMIT ?
+10:51:33.576 [http-nio-8080-exec-35] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - ==> Parameters: 10(Integer)
+10:51:33.590 [http-nio-8080-exec-35] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - <==      Total: 4
+10:52:06.996 [http-nio-8080-exec-41] DEBUG c.r.s.m.S.selectDeptList - [debug,135] - ==>  Preparing: select d.dept_id, d.parent_id, d.ancestors, d.dept_name, d.order_num, d.leader, d.phone, d.email, d.status, d.del_flag, d.create_by, d.create_time from sys_dept d where d.del_flag = '0' order by d.parent_id, d.order_num
+10:52:07.004 [http-nio-8080-exec-41] DEBUG c.r.s.m.S.selectDeptList - [debug,135] - ==> Parameters: 
+10:52:07.066 [http-nio-8080-exec-41] DEBUG c.r.s.m.S.selectDeptList - [debug,135] - <==      Total: 10
+10:52:07.080 [http-nio-8080-exec-40] DEBUG c.r.s.m.S.selectUserList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM sys_user u LEFT JOIN sys_dept d ON u.dept_id = d.dept_id WHERE u.del_flag = '0'
+10:52:07.085 [http-nio-8080-exec-40] DEBUG c.r.s.m.S.selectUserList_COUNT - [debug,135] - ==> Parameters: 
+10:52:07.096 [http-nio-8080-exec-40] DEBUG c.r.s.m.S.selectUserList_COUNT - [debug,135] - <==      Total: 1
+10:52:07.103 [http-nio-8080-exec-40] DEBUG c.r.s.m.S.selectUserList - [debug,135] - ==>  Preparing: select u.user_id, u.dept_id, u.nick_name, u.user_name, u.email, u.avatar, u.phonenumber, u.sex, u.status, u.del_flag, u.login_ip, u.login_date, u.create_by, u.create_time, u.remark, d.dept_name, d.leader from sys_user u left join sys_dept d on u.dept_id = d.dept_id where u.del_flag = '0' LIMIT ?
+10:52:07.108 [http-nio-8080-exec-40] DEBUG c.r.s.m.S.selectUserList - [debug,135] - ==> Parameters: 10(Integer)
+10:52:07.131 [http-nio-8080-exec-40] DEBUG c.r.s.m.S.selectUserList - [debug,135] - <==      Total: 6
+10:52:19.721 [http-nio-8080-exec-38] DEBUG c.r.m.m.E.selectEbUserAddressList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM eb_user_address
+10:52:19.734 [http-nio-8080-exec-38] DEBUG c.r.m.m.E.selectEbUserAddressList_COUNT - [debug,135] - ==> Parameters: 
+10:52:19.749 [http-nio-8080-exec-38] DEBUG c.r.m.m.E.selectEbUserAddressList_COUNT - [debug,135] - <==      Total: 1
+10:52:19.753 [http-nio-8080-exec-38] DEBUG c.r.m.m.E.selectEbUserAddressList - [debug,135] - ==>  Preparing: select id, uid, real_name, phone, province, city, city_id, district, detail, post_code, longitude, latitude, is_default, is_del, create_time, update_time from eb_user_address LIMIT ?
+10:52:19.760 [http-nio-8080-exec-38] DEBUG c.r.m.m.E.selectEbUserAddressList - [debug,135] - ==> Parameters: 10(Integer)
+10:52:19.784 [http-nio-8080-exec-38] DEBUG c.r.m.m.E.selectEbUserAddressList - [debug,135] - <==      Total: 5
+10:52:39.859 [http-nio-8080-exec-45] DEBUG c.r.m.m.M.selectMallCartByCartId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where cart_id = ?
+10:52:39.868 [http-nio-8080-exec-45] DEBUG c.r.m.m.M.selectMallCartByCartId - [debug,135] - ==> Parameters: 1(Long)
+10:52:39.880 [http-nio-8080-exec-45] DEBUG c.r.m.m.M.selectMallCartByCartId - [debug,135] - <==      Total: 1
+10:52:44.693 [http-nio-8080-exec-54] DEBUG c.r.m.m.M.selectMallCartByCartId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where cart_id = ?
+10:52:44.698 [http-nio-8080-exec-54] DEBUG c.r.m.m.M.selectMallCartByCartId - [debug,135] - ==> Parameters: 1(Long)
+10:52:44.703 [http-nio-8080-exec-54] DEBUG c.r.m.m.M.selectMallCartByCartId - [debug,135] - <==      Total: 1
+10:52:50.273 [http-nio-8080-exec-56] DEBUG c.r.m.m.M.updateMallCart - [debug,135] - ==>  Preparing: update mall_cart SET user_id = ?, product_id = ?, cart_num = ?, product_price = ?, product_name = ?, product_image = ?, sku = ?, is_checked = ?, status = ?, del_flag = ?, create_by = ?, create_time = ?, update_by = ?, update_time = ?, remark = ? where cart_id = ?
+10:52:50.288 [http-nio-8080-exec-56] DEBUG c.r.m.m.M.updateMallCart - [debug,135] - ==> Parameters: 1(Long), 1(Long), 1(Integer), 99(BigDecimal), 无线蓝牙耳机(String), https://picsum.photos/seed/p1/400/400(String), 白色(String), 1(String), 0(String), 0(String), admin(String), 2026-07-14 09:55:30.0(Timestamp), (String), 2026-07-14 10:52:50.259(Timestamp), (String), 1(Long)
+10:52:50.300 [http-nio-8080-exec-56] DEBUG c.r.m.m.M.updateMallCart - [debug,135] - <==    Updates: 1
+10:52:50.397 [schedule-pool-3] DEBUG c.r.s.m.S.insertOperlog - [debug,135] - ==>  Preparing: insert into sys_oper_log(title, business_type, method, request_method, operator_type, oper_name, dept_name, oper_url, oper_ip, oper_location, oper_param, json_result, status, error_msg, cost_time, oper_time) values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, sysdate())
+10:52:50.411 [schedule-pool-3] DEBUG c.r.s.m.S.insertOperlog - [debug,135] - ==> Parameters: 购物车(String), 2(Integer), com.ruoyi.web.controller.mall.MallCartController.edit()(String), PUT(String), 1(Integer), admin(String), 研发部门(String), /ruoyi-mall/cart(String), 127.0.0.1(String), 内网IP(String), {"cartId":1,"cartNum":1,"createBy":"admin","createTime":"2026-07-14 09:55:30","delFlag":"0","isChecked":"1","params":{},"productId":1,"productImage":"https://picsum.photos/seed/p1/400/400","productName":"无线蓝牙耳机","productPrice":99,"remark":"","sku":"白色","status":"0","updateBy":"","updateTime":"2026-07-14 10:52:50","userId":1} (String), {"msg":"操作成功","code":200}(String), 0(Integer), null, 113(Long)
+10:52:50.428 [schedule-pool-3] DEBUG c.r.s.m.S.insertOperlog - [debug,135] - <==    Updates: 1
+10:52:50.764 [http-nio-8080-exec-48] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_cart
+10:52:50.776 [http-nio-8080-exec-48] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - ==> Parameters: 
+10:52:50.783 [http-nio-8080-exec-48] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - <==      Total: 1
+10:52:50.785 [http-nio-8080-exec-48] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart LIMIT ?
+10:52:50.792 [http-nio-8080-exec-48] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - ==> Parameters: 10(Integer)
+10:52:50.799 [http-nio-8080-exec-48] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - <==      Total: 4
+10:53:23.087 [http-nio-8080-exec-58] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - ==>  Preparing: select u.user_id, u.dept_id, u.user_name, u.nick_name, u.email, u.avatar, u.phonenumber, u.password, u.sex, u.status, u.del_flag, u.login_ip, u.login_date, u.pwd_update_date, u.create_by, u.create_time, u.update_by, u.update_time, u.remark, d.dept_id, d.parent_id, d.ancestors, d.dept_name, d.order_num, d.leader, d.status as dept_status, r.role_id, r.role_name, r.role_key, r.role_sort, r.data_scope, r.status as role_status from sys_user u left join sys_dept d on u.dept_id = d.dept_id left join sys_user_role ur on u.user_id = ur.user_id left join sys_role r on r.role_id = ur.role_id where u.user_name = ? and u.del_flag = '0'
+10:53:23.097 [http-nio-8080-exec-58] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - ==> Parameters: 15888888888(String)
+10:53:23.105 [http-nio-8080-exec-58] DEBUG c.r.s.m.S.selectUserByUserName - [debug,135] - <==      Total: 0
+10:53:23.112 [http-nio-8080-exec-58] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleServiceException,61] - 账号不存在，请先注册
+com.ruoyi.common.exception.ServiceException: 账号不存在，请先注册
+	at com.ruoyi.framework.web.service.AppAuthService.sendSmsCode(AppAuthService.java:67)
+	at com.ruoyi.app.auth.AppAuthController.sendCode(AppAuthController.java:32)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+10:53:37.003 [http-nio-8080-exec-55] DEBUG c.r.m.m.E.selectEbUserAddressList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM eb_user_address
+10:53:37.008 [http-nio-8080-exec-55] DEBUG c.r.m.m.E.selectEbUserAddressList_COUNT - [debug,135] - ==> Parameters: 
+10:53:37.012 [http-nio-8080-exec-55] DEBUG c.r.m.m.E.selectEbUserAddressList_COUNT - [debug,135] - <==      Total: 1
+10:53:37.016 [http-nio-8080-exec-55] DEBUG c.r.m.m.E.selectEbUserAddressList - [debug,135] - ==>  Preparing: select id, uid, real_name, phone, province, city, city_id, district, detail, post_code, longitude, latitude, is_default, is_del, create_time, update_time from eb_user_address LIMIT ?
+10:53:37.020 [http-nio-8080-exec-55] DEBUG c.r.m.m.E.selectEbUserAddressList - [debug,135] - ==> Parameters: 10(Integer)
+10:53:37.028 [http-nio-8080-exec-55] DEBUG c.r.m.m.E.selectEbUserAddressList - [debug,135] - <==      Total: 5
+10:53:45.117 [http-nio-8080-exec-60] DEBUG c.r.m.m.E.selectEbUserAddressById - [debug,135] - ==>  Preparing: select id, uid, real_name, phone, province, city, city_id, district, detail, post_code, longitude, latitude, is_default, is_del, create_time, update_time from eb_user_address where id = ?
+10:53:45.133 [http-nio-8080-exec-60] DEBUG c.r.m.m.E.selectEbUserAddressById - [debug,135] - ==> Parameters: 3(Integer)
+10:53:45.140 [http-nio-8080-exec-60] DEBUG c.r.m.m.E.selectEbUserAddressById - [debug,135] - <==      Total: 1
+10:54:09.592 [http-nio-8080-exec-46] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+10:54:09.606 [http-nio-8080-exec-46] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+10:54:09.615 [http-nio-8080-exec-46] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 3
+10:54:10.707 [http-nio-8080-exec-63] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+10:54:10.712 [http-nio-8080-exec-63] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+10:54:10.714 [http-nio-8080-exec-62] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+10:54:10.719 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+10:54:10.719 [http-nio-8080-exec-63] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+10:54:10.720 [http-nio-8080-exec-62] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+10:54:10.722 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+10:54:10.722 [http-nio-8080-exec-63] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+10:54:10.726 [http-nio-8080-exec-62] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+10:54:10.726 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+10:54:10.727 [http-nio-8080-exec-63] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+10:54:10.729 [http-nio-8080-exec-62] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+10:54:10.729 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+10:54:10.732 [http-nio-8080-exec-62] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+10:54:10.733 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+10:54:10.734 [http-nio-8080-exec-63] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+10:54:10.736 [http-nio-8080-exec-62] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+10:54:10.737 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+10:59:57.012 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+10:59:57.016 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+10:59:57.030 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 3
+10:59:59.485 [http-nio-8080-exec-47] DEBUG c.r.m.m.M.deleteMallCartByUserId - [debug,135] - ==>  Preparing: update mall_cart set del_flag = '2' where user_id = ?
+10:59:59.498 [http-nio-8080-exec-47] DEBUG c.r.m.m.M.deleteMallCartByUserId - [debug,135] - ==> Parameters: 1(Long)
+10:59:59.512 [http-nio-8080-exec-47] DEBUG c.r.m.m.M.deleteMallCartByUserId - [debug,135] - <==    Updates: 3
+10:59:59.554 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+10:59:59.562 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+10:59:59.573 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 0
+11:00:00.400 [http-nio-8080-exec-64] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:00:00.402 [http-nio-8080-exec-66] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:00:00.402 [http-nio-8080-exec-65] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:00:00.406 [http-nio-8080-exec-66] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:00:00.406 [http-nio-8080-exec-64] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:00:00.407 [http-nio-8080-exec-65] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:00:00.411 [http-nio-8080-exec-64] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:00:00.411 [http-nio-8080-exec-66] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:00:00.411 [http-nio-8080-exec-65] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:00:00.415 [http-nio-8080-exec-64] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:00:00.417 [http-nio-8080-exec-66] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:00:00.417 [http-nio-8080-exec-65] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:00:00.421 [http-nio-8080-exec-64] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:00.422 [http-nio-8080-exec-66] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:00.423 [http-nio-8080-exec-65] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:00.431 [http-nio-8080-exec-64] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:00:00.432 [http-nio-8080-exec-65] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:00:00.432 [http-nio-8080-exec-66] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:00:03.610 [http-nio-8080-exec-67] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+11:00:03.615 [http-nio-8080-exec-67] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+11:00:03.630 [http-nio-8080-exec-67] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 0
+11:00:59.103 [http-nio-8080-exec-71] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:00:59.104 [http-nio-8080-exec-76] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:00:59.110 [http-nio-8080-exec-71] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:00:59.110 [http-nio-8080-exec-76] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:00:59.113 [http-nio-8080-exec-73] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:00:59.115 [http-nio-8080-exec-71] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:00:59.115 [http-nio-8080-exec-76] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:00:59.116 [http-nio-8080-exec-73] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:00:59.118 [http-nio-8080-exec-71] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:00:59.119 [http-nio-8080-exec-76] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:00:59.121 [http-nio-8080-exec-73] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:00:59.121 [http-nio-8080-exec-71] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:59.123 [http-nio-8080-exec-76] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:59.124 [http-nio-8080-exec-73] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:00:59.127 [http-nio-8080-exec-73] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:59.129 [http-nio-8080-exec-76] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:00:59.129 [http-nio-8080-exec-71] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:00:59.132 [http-nio-8080-exec-73] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:00:59.164 [http-nio-8080-exec-74] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:00:59.165 [http-nio-8080-exec-75] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:00:59.165 [http-nio-8080-exec-84] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:00:59.166 [http-nio-8080-exec-74] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:00:59.168 [http-nio-8080-exec-75] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:00:59.170 [http-nio-8080-exec-84] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:00:59.173 [http-nio-8080-exec-75] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:00:59.173 [http-nio-8080-exec-74] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:00:59.175 [http-nio-8080-exec-84] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:00:59.176 [http-nio-8080-exec-75] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:00:59.176 [http-nio-8080-exec-74] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:00:59.177 [http-nio-8080-exec-84] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:00:59.178 [http-nio-8080-exec-75] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:59.179 [http-nio-8080-exec-74] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:59.180 [http-nio-8080-exec-84] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:00:59.183 [http-nio-8080-exec-75] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:00:59.183 [http-nio-8080-exec-84] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:00:59.186 [http-nio-8080-exec-74] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:01:26.884 [http-nio-8080-exec-82] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:01:26.886 [http-nio-8080-exec-83] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:01:26.886 [http-nio-8080-exec-70] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:01:26.890 [http-nio-8080-exec-82] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:01:26.891 [http-nio-8080-exec-83] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:01:26.891 [http-nio-8080-exec-70] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:01:26.896 [http-nio-8080-exec-83] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:01:26.897 [http-nio-8080-exec-82] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:01:26.897 [http-nio-8080-exec-70] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:01:26.900 [http-nio-8080-exec-83] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:01:26.900 [http-nio-8080-exec-82] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:01:26.901 [http-nio-8080-exec-70] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:01:26.904 [http-nio-8080-exec-83] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 50(Integer)
+11:01:26.905 [http-nio-8080-exec-82] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:26.905 [http-nio-8080-exec-70] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:26.911 [http-nio-8080-exec-70] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:01:26.912 [http-nio-8080-exec-83] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:01:26.912 [http-nio-8080-exec-82] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:01:26.957 [http-nio-8080-exec-86] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:01:26.957 [http-nio-8080-exec-85] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:01:26.959 [http-nio-8080-exec-87] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:01:26.962 [http-nio-8080-exec-86] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:01:26.962 [http-nio-8080-exec-87] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:01:26.963 [http-nio-8080-exec-85] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:01:26.965 [http-nio-8080-exec-86] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:01:26.965 [http-nio-8080-exec-87] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:01:26.966 [http-nio-8080-exec-85] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:01:26.968 [http-nio-8080-exec-86] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:01:26.969 [http-nio-8080-exec-87] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:01:26.969 [http-nio-8080-exec-85] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:01:26.971 [http-nio-8080-exec-86] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 50(Integer)
+11:01:26.973 [http-nio-8080-exec-87] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:26.973 [http-nio-8080-exec-85] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:26.979 [http-nio-8080-exec-87] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:01:26.979 [http-nio-8080-exec-85] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:01:26.980 [http-nio-8080-exec-86] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:01:32.721 [http-nio-8080-exec-89] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:01:32.721 [http-nio-8080-exec-90] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:01:32.721 [http-nio-8080-exec-80] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:01:32.725 [http-nio-8080-exec-90] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:01:32.725 [http-nio-8080-exec-89] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:01:32.725 [http-nio-8080-exec-80] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:01:32.729 [http-nio-8080-exec-90] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:01:32.730 [http-nio-8080-exec-89] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:01:32.730 [http-nio-8080-exec-80] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:01:32.731 [http-nio-8080-exec-90] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:01:32.731 [http-nio-8080-exec-89] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:01:32.732 [http-nio-8080-exec-80] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:01:32.734 [http-nio-8080-exec-89] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:32.734 [http-nio-8080-exec-90] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:32.735 [http-nio-8080-exec-80] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:32.740 [http-nio-8080-exec-89] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:01:32.740 [http-nio-8080-exec-90] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:01:32.741 [http-nio-8080-exec-80] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:01:34.726 [http-nio-8080-exec-92] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:01:34.730 [http-nio-8080-exec-92] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:01:34.733 [http-nio-8080-exec-94] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:01:34.735 [http-nio-8080-exec-93] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:01:34.737 [http-nio-8080-exec-92] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:01:34.737 [http-nio-8080-exec-94] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:01:34.740 [http-nio-8080-exec-93] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:01:34.740 [http-nio-8080-exec-92] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:01:34.743 [http-nio-8080-exec-94] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:01:34.744 [http-nio-8080-exec-93] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:01:34.744 [http-nio-8080-exec-92] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:34.747 [http-nio-8080-exec-94] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:01:34.748 [http-nio-8080-exec-93] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:01:34.751 [http-nio-8080-exec-94] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:34.753 [http-nio-8080-exec-93] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:01:34.753 [http-nio-8080-exec-92] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:01:34.757 [http-nio-8080-exec-94] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:01:34.762 [http-nio-8080-exec-93] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:02:23.035 [http-nio-8080-exec-95] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+11:02:23.040 [http-nio-8080-exec-95] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+11:02:23.045 [http-nio-8080-exec-95] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 0
+11:02:23.057 [http-nio-8080-exec-96] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+11:02:23.061 [http-nio-8080-exec-96] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+11:02:23.067 [http-nio-8080-exec-96] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 0
+11:04:42.690 [http-nio-8080-exec-3] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:04:42.693 [http-nio-8080-exec-4] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:04:42.693 [http-nio-8080-exec-5] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:04:42.693 [http-nio-8080-exec-3] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:04:42.696 [http-nio-8080-exec-4] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:04:42.697 [http-nio-8080-exec-5] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:04:42.699 [http-nio-8080-exec-3] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:04:42.700 [http-nio-8080-exec-5] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:04:42.700 [http-nio-8080-exec-4] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:04:42.700 [http-nio-8080-exec-3] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:04:42.702 [http-nio-8080-exec-5] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:04:42.702 [http-nio-8080-exec-4] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:04:42.703 [http-nio-8080-exec-3] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:42.705 [http-nio-8080-exec-5] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:42.707 [http-nio-8080-exec-4] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:42.711 [http-nio-8080-exec-5] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:04:42.711 [http-nio-8080-exec-3] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:04:42.712 [http-nio-8080-exec-4] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:04:42.738 [http-nio-8080-exec-7] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:04:42.738 [http-nio-8080-exec-6] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:04:42.738 [http-nio-8080-exec-2] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:04:42.741 [http-nio-8080-exec-7] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:04:42.742 [http-nio-8080-exec-6] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:04:42.742 [http-nio-8080-exec-2] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:04:42.745 [http-nio-8080-exec-6] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:04:42.745 [http-nio-8080-exec-7] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:04:42.746 [http-nio-8080-exec-2] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:04:42.748 [http-nio-8080-exec-6] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:04:42.748 [http-nio-8080-exec-7] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:04:42.749 [http-nio-8080-exec-2] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:04:42.751 [http-nio-8080-exec-6] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:42.752 [http-nio-8080-exec-7] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:42.752 [http-nio-8080-exec-2] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:42.756 [http-nio-8080-exec-6] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:04:42.756 [http-nio-8080-exec-7] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:04:42.757 [http-nio-8080-exec-2] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:04:50.062 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==>  Preparing: select config_id, config_name, config_key, config_value, config_type, create_by, create_time, update_by, update_time, remark from sys_config WHERE config_key = ?
+11:04:50.069 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==> Parameters: sys.account.chrtype(String)
+11:04:50.078 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - <==      Total: 0
+11:04:50.085 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==>  Preparing: select config_id, config_name, config_key, config_value, config_type, create_by, create_time, update_by, update_time, remark from sys_config WHERE config_key = ?
+11:04:50.089 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==> Parameters: sys.account.initPasswordModify(String)
+11:04:50.093 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - <==      Total: 0
+11:04:50.099 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==>  Preparing: select config_id, config_name, config_key, config_value, config_type, create_by, create_time, update_by, update_time, remark from sys_config WHERE config_key = ?
+11:04:50.103 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - ==> Parameters: sys.account.passwordValidateDays(String)
+11:04:50.107 [http-nio-8080-exec-11] DEBUG c.r.s.m.S.selectConfig - [debug,135] - <==      Total: 0
+11:04:50.153 [http-nio-8080-exec-9] DEBUG c.r.s.m.S.selectMenuTreeAll - [debug,135] - ==>  Preparing: select distinct m.menu_id, m.parent_id, m.menu_name, m.path, m.component, m.`query`, m.route_name, m.visible, m.status, ifnull(m.perms,'') as perms, m.is_frame, m.is_cache, m.menu_type, m.icon, m.order_num, m.create_time from sys_menu m where m.menu_type in ('M', 'C') and m.status = 0 order by m.parent_id, m.order_num
+11:04:50.160 [http-nio-8080-exec-9] DEBUG c.r.s.m.S.selectMenuTreeAll - [debug,135] - ==> Parameters: 
+11:04:50.191 [http-nio-8080-exec-9] DEBUG c.r.s.m.S.selectMenuTreeAll - [debug,135] - <==      Total: 33
+11:04:50.736 [http-nio-8080-exec-10] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_cart
+11:04:50.741 [http-nio-8080-exec-10] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - ==> Parameters: 
+11:04:50.743 [http-nio-8080-exec-10] DEBUG c.r.m.m.M.selectMallCartList_COUNT - [debug,135] - <==      Total: 1
+11:04:50.746 [http-nio-8080-exec-10] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart LIMIT ?
+11:04:50.748 [http-nio-8080-exec-10] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:50.752 [http-nio-8080-exec-10] DEBUG c.r.m.m.M.selectMallCartList - [debug,135] - <==      Total: 4
+11:04:51.048 [http-nio-8080-exec-8] DEBUG c.r.s.m.S.selectNoticeListWithReadStatus - [debug,135] - ==>  Preparing: select n.notice_id as noticeId, n.notice_title as noticeTitle, n.notice_type as noticeType, n.status, n.create_by as createBy, n.create_time as createTime, case when r.notice_id is not null then true else false end as isRead from sys_notice n left join sys_notice_read r on r.notice_id = n.notice_id and r.user_id = ? where n.status = '0' order by n.notice_id desc limit ?
+11:04:51.055 [http-nio-8080-exec-8] DEBUG c.r.s.m.S.selectNoticeListWithReadStatus - [debug,135] - ==> Parameters: 1(Long), 5(Integer)
+11:04:51.068 [http-nio-8080-exec-8] DEBUG c.r.s.m.S.selectNoticeListWithReadStatus - [debug,135] - <==      Total: 2
+11:04:55.222 [http-nio-8080-exec-19] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:04:55.226 [http-nio-8080-exec-13] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:04:55.226 [http-nio-8080-exec-19] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:04:55.230 [http-nio-8080-exec-13] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:04:55.230 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:04:55.233 [http-nio-8080-exec-19] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:04:55.237 [http-nio-8080-exec-13] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:04:55.237 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:04:55.238 [http-nio-8080-exec-19] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:04:55.241 [http-nio-8080-exec-13] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:04:55.242 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:04:55.245 [http-nio-8080-exec-13] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:55.245 [http-nio-8080-exec-19] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:55.246 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:04:55.253 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:55.254 [http-nio-8080-exec-19] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:04:55.256 [http-nio-8080-exec-13] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:04:55.260 [http-nio-8080-exec-14] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:04:55.282 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:04:55.282 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:04:55.283 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:04:55.285 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:04:55.286 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:04:55.286 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:04:55.288 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:04:55.288 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:04:55.290 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:04:55.290 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:04:55.290 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:04:55.291 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:04:55.294 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:55.294 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:55.295 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:04:55.299 [http-nio-8080-exec-18] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:04:55.299 [http-nio-8080-exec-16] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:04:55.300 [http-nio-8080-exec-15] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:05:03.011 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:05:03.013 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:05:03.013 [http-nio-8080-exec-20] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:05:03.018 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:05:03.018 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:05:03.019 [http-nio-8080-exec-20] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:05:03.024 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:05:03.024 [http-nio-8080-exec-20] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:05:03.024 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:05:03.028 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:05:03.028 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:05:03.028 [http-nio-8080-exec-20] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:05:03.030 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 50(Integer)
+11:05:03.031 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:05:03.031 [http-nio-8080-exec-20] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:05:03.036 [http-nio-8080-exec-20] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:05:03.036 [http-nio-8080-exec-17] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:05:03.037 [http-nio-8080-exec-26] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:05:03.066 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:05:03.066 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:05:03.067 [http-nio-8080-exec-23] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:05:03.069 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:05:03.070 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:05:03.070 [http-nio-8080-exec-23] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:05:03.073 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:05:03.073 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:05:03.074 [http-nio-8080-exec-23] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:05:03.075 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:05:03.076 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:05:03.076 [http-nio-8080-exec-23] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:05:03.079 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:05:03.079 [http-nio-8080-exec-23] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 50(Integer)
+11:05:03.079 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:05:03.083 [http-nio-8080-exec-22] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:05:03.083 [http-nio-8080-exec-21] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:05:03.083 [http-nio-8080-exec-23] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:05:04.264 [http-nio-8080-exec-25] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+11:05:04.268 [http-nio-8080-exec-25] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+11:05:04.273 [http-nio-8080-exec-25] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 0
+11:05:04.290 [http-nio-8080-exec-24] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+11:05:04.295 [http-nio-8080-exec-24] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+11:05:04.301 [http-nio-8080-exec-24] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 0
+11:05:06.462 [http-nio-8080-exec-12] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==>  Preparing: select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart where user_id = ? and del_flag = '0' and status = '0' order by create_time desc
+11:05:06.467 [http-nio-8080-exec-12] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - ==> Parameters: 1(Long)
+11:05:06.473 [http-nio-8080-exec-12] DEBUG c.r.m.m.M.selectMallCartListByUserId - [debug,135] - <==      Total: 0
+11:05:07.062 [http-nio-8080-exec-28] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:05:07.064 [http-nio-8080-exec-29] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:05:07.068 [http-nio-8080-exec-30] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:05:07.068 [http-nio-8080-exec-28] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:05:07.068 [http-nio-8080-exec-29] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:05:07.070 [http-nio-8080-exec-30] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:05:07.073 [http-nio-8080-exec-28] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:05:07.073 [http-nio-8080-exec-29] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:05:07.075 [http-nio-8080-exec-30] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:05:07.076 [http-nio-8080-exec-28] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:05:07.076 [http-nio-8080-exec-29] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:05:07.077 [http-nio-8080-exec-30] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:05:07.078 [http-nio-8080-exec-28] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:05:07.078 [http-nio-8080-exec-29] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:05:07.080 [http-nio-8080-exec-30] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:05:07.086 [http-nio-8080-exec-29] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:05:07.086 [http-nio-8080-exec-30] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:05:07.086 [http-nio-8080-exec-28] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:05:51.931 [http-nio-8080-exec-36] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:05:51.935 [http-nio-8080-exec-36] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:05:51.940 [http-nio-8080-exec-36] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:05:51.944 [http-nio-8080-exec-36] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:05:51.948 [http-nio-8080-exec-36] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:05:51.956 [http-nio-8080-exec-36] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:05:54.800 [http-nio-8080-exec-37] DEBUG c.r.p.m.M.selectMallProductByProductId - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product where product_id = ?
+11:05:54.808 [http-nio-8080-exec-37] DEBUG c.r.p.m.M.selectMallProductByProductId - [debug,135] - ==> Parameters: 1(Long)
+11:05:54.820 [http-nio-8080-exec-37] DEBUG c.r.p.m.M.selectMallProductByProductId - [debug,135] - <==      Total: 1
+11:06:00.904 [http-nio-8080-exec-44] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:06:00.906 [http-nio-8080-exec-44] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:06:00.910 [http-nio-8080-exec-44] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:06:00.911 [http-nio-8080-exec-39] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:06:00.911 [http-nio-8080-exec-42] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:06:00.912 [http-nio-8080-exec-44] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:06:00.913 [http-nio-8080-exec-39] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:06:00.915 [http-nio-8080-exec-42] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:06:00.915 [http-nio-8080-exec-44] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:00.918 [http-nio-8080-exec-39] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:06:00.918 [http-nio-8080-exec-42] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:06:00.920 [http-nio-8080-exec-44] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:06:00.922 [http-nio-8080-exec-39] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:06:00.922 [http-nio-8080-exec-42] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:06:00.925 [http-nio-8080-exec-39] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:00.927 [http-nio-8080-exec-42] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:00.933 [http-nio-8080-exec-39] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:06:00.933 [http-nio-8080-exec-42] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:06:00.948 [http-nio-8080-exec-41] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:06:00.952 [http-nio-8080-exec-41] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:06:00.955 [http-nio-8080-exec-40] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:06:00.957 [http-nio-8080-exec-41] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:06:00.958 [http-nio-8080-exec-43] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:06:00.959 [http-nio-8080-exec-40] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:06:00.959 [http-nio-8080-exec-41] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:06:00.961 [http-nio-8080-exec-43] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:06:00.963 [http-nio-8080-exec-40] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:06:00.963 [http-nio-8080-exec-41] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:00.964 [http-nio-8080-exec-40] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:06:00.964 [http-nio-8080-exec-43] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:06:00.966 [http-nio-8080-exec-41] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:06:00.967 [http-nio-8080-exec-40] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:00.967 [http-nio-8080-exec-43] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:06:00.972 [http-nio-8080-exec-43] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:00.974 [http-nio-8080-exec-40] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:06:00.979 [http-nio-8080-exec-43] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:06:20.197 [http-nio-8080-exec-58] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleException,111] - 请求地址'/app/ruoyi-mall_product/product/1',发生系统异常.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource app/ruoyi-mall_product/product/1 for request '/app/ruoyi-mall_product/product/1'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:526)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+11:06:26.078 [http-nio-8080-exec-60] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:06:26.078 [http-nio-8080-exec-55] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:06:26.079 [http-nio-8080-exec-59] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:06:26.081 [http-nio-8080-exec-60] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:06:26.081 [http-nio-8080-exec-55] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:06:26.082 [http-nio-8080-exec-59] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:06:26.085 [http-nio-8080-exec-55] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:06:26.085 [http-nio-8080-exec-60] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:06:26.087 [http-nio-8080-exec-59] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:06:26.088 [http-nio-8080-exec-55] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:06:26.091 [http-nio-8080-exec-60] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:06:26.091 [http-nio-8080-exec-59] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:06:26.094 [http-nio-8080-exec-55] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:26.095 [http-nio-8080-exec-60] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:26.095 [http-nio-8080-exec-59] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:26.099 [http-nio-8080-exec-55] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:06:26.100 [http-nio-8080-exec-59] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:06:26.102 [http-nio-8080-exec-60] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:06:26.891 [http-nio-8080-exec-46] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleException,111] - 请求地址'/app/ruoyi-mall_product/product/2',发生系统异常.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource app/ruoyi-mall_product/product/2 for request '/app/ruoyi-mall_product/product/2'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:526)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+11:06:28.826 [http-nio-8080-exec-63] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:06:28.828 [http-nio-8080-exec-62] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:06:28.831 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:06:28.831 [http-nio-8080-exec-63] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:06:28.833 [http-nio-8080-exec-62] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:06:28.834 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:06:28.837 [http-nio-8080-exec-63] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:06:28.839 [http-nio-8080-exec-62] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:06:28.840 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:06:28.840 [http-nio-8080-exec-63] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:06:28.841 [http-nio-8080-exec-62] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:06:28.842 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:06:28.843 [http-nio-8080-exec-63] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:28.845 [http-nio-8080-exec-62] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:28.845 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:28.848 [http-nio-8080-exec-63] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:06:28.849 [http-nio-8080-exec-49] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:06:28.850 [http-nio-8080-exec-62] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:06:32.780 [http-nio-8080-exec-57] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleException,111] - 请求地址'/app/ruoyi-mall_product/product/3',发生系统异常.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource app/ruoyi-mall_product/product/3 for request '/app/ruoyi-mall_product/product/3'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:526)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+11:06:42.258 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:06:42.258 [http-nio-8080-exec-51] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:06:42.261 [http-nio-8080-exec-53] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:06:42.274 [http-nio-8080-exec-51] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:06:42.274 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:06:42.274 [http-nio-8080-exec-53] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:06:42.278 [http-nio-8080-exec-51] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:06:42.278 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:06:42.278 [http-nio-8080-exec-53] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:06:42.279 [http-nio-8080-exec-51] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:06:42.280 [http-nio-8080-exec-53] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:06:42.280 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:06:42.282 [http-nio-8080-exec-51] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:42.282 [http-nio-8080-exec-53] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:42.283 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:42.286 [http-nio-8080-exec-53] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:06:42.286 [http-nio-8080-exec-52] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:06:42.289 [http-nio-8080-exec-51] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:06:43.231 [http-nio-8080-exec-47] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleException,111] - 请求地址'/app/ruoyi-mall_product/product/5',发生系统异常.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource app/ruoyi-mall_product/product/5 for request '/app/ruoyi-mall_product/product/5'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:526)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+11:06:48.000 [http-nio-8080-exec-64] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:06:48.000 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_category
+11:06:48.003 [http-nio-8080-exec-64] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:06:48.005 [http-nio-8080-exec-65] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_banner
+11:06:48.005 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - ==> Parameters: 
+11:06:48.010 [http-nio-8080-exec-65] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - ==> Parameters: 
+11:06:48.010 [http-nio-8080-exec-64] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:06:48.011 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCategoryList_COUNT - [debug,135] - <==      Total: 1
+11:06:48.014 [http-nio-8080-exec-65] DEBUG c.r.m.m.M.selectMallBannerList_COUNT - [debug,135] - <==      Total: 1
+11:06:48.014 [http-nio-8080-exec-64] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:06:48.014 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==>  Preparing: select category_id, category_name, parent_id, sort_order, icon, status, create_by, create_time, update_by, update_time, remark from mall_category LIMIT ?
+11:06:48.016 [http-nio-8080-exec-65] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==>  Preparing: select banner_id, banner_title, banner_image, banner_url, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_banner LIMIT ?
+11:06:48.018 [http-nio-8080-exec-64] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:48.018 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:48.019 [http-nio-8080-exec-65] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - ==> Parameters: 10(Integer)
+11:06:48.022 [http-nio-8080-exec-61] DEBUG c.r.m.m.M.selectMallCategoryList - [debug,135] - <==      Total: 6
+11:06:48.024 [http-nio-8080-exec-65] DEBUG c.r.m.m.M.selectMallBannerList - [debug,135] - <==      Total: 3
+11:06:48.025 [http-nio-8080-exec-64] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5
+11:06:49.304 [http-nio-8080-exec-66] ERROR c.r.f.w.e.GlobalExceptionHandler - [handleException,111] - 请求地址'/app/ruoyi-mall_product/product/5',发生系统异常.
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource app/ruoyi-mall_product/product/5 for request '/app/ruoyi-mall_product/product/5'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:526)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.alibaba.druid.support.jakarta.WebStatFilter.doFilter(WebStatFilter.java:113)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.ruoyi.common.filter.RepeatableFilter.doFilter(RepeatableFilter.java:43)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:376)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at com.ruoyi.framework.security.filter.JwtAuthenticationTokenFilter.doFilterInternal(JwtAuthenticationTokenFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:385)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+11:07:51.278 [http-nio-8080-exec-75] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==>  Preparing: SELECT count(0) FROM mall_product
+11:07:51.281 [http-nio-8080-exec-75] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - ==> Parameters: 
+11:07:51.283 [http-nio-8080-exec-75] DEBUG c.r.p.m.M.selectMallProductList_COUNT - [debug,135] - <==      Total: 1
+11:07:51.287 [http-nio-8080-exec-75] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==>  Preparing: select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product LIMIT ?
+11:07:51.288 [http-nio-8080-exec-75] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - ==> Parameters: 10(Integer)
+11:07:51.293 [http-nio-8080-exec-75] DEBUG c.r.p.m.M.selectMallProductList - [debug,135] - <==      Total: 5

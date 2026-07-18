@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.mall.mapper.MallCartMapper">
+    
+    <resultMap type="MallCart" id="MallCartResult">
+        <result property="cartId"    column="cart_id"    />
+        <result property="userId"    column="user_id"    />
+        <result property="productId"    column="product_id"    />
+        <result property="cartNum"    column="cart_num"    />
+        <result property="productPrice"    column="product_price"    />
+        <result property="productName"    column="product_name"    />
+        <result property="productImage"    column="product_image"    />
+        <result property="sku"    column="sku"    />
+        <result property="isChecked"    column="is_checked"    />
+        <result property="status"    column="status"    />
+        <result property="delFlag"    column="del_flag"    />
+        <result property="createBy"    column="create_by"    />
+        <result property="createTime"    column="create_time"    />
+        <result property="updateBy"    column="update_by"    />
+        <result property="updateTime"    column="update_time"    />
+        <result property="remark"    column="remark"    />
+    </resultMap>
+
+    <sql id="selectMallCartVo">
+        select cart_id, user_id, product_id, cart_num, product_price, product_name, product_image, sku, is_checked, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_cart
+    </sql>
+
+    <select id="selectMallCartList" parameterType="MallCart" resultMap="MallCartResult">
+        <include refid="selectMallCartVo"/>
+        <where>  
+            and del_flag = '0'
+            <if test="userId != null "> and user_id = #{userId}</if>
+            <if test="productId != null "> and product_id = #{productId}</if>
+            <if test="status != null  and status != ''"> and status = #{status}</if>
+        </where>
+    </select>
+    
+    <select id="selectMallCartByCartId" parameterType="Long" resultMap="MallCartResult">
+        <include refid="selectMallCartVo"/>
+        where cart_id = #{cartId}
+    </select>
+
+    <select id="selectMallCartByUserIdAndProductId" parameterType="MallCart" resultMap="MallCartResult">
+        <include refid="selectMallCartVo"/>
+        where user_id = #{userId} and product_id = #{productId} and del_flag = '0'
+    </select>
+
+    <select id="selectMallCartListByUserId" parameterType="Long" resultMap="MallCartResult">
+        <include refid="selectMallCartVo"/>
+        where user_id = #{userId} and del_flag = '0' and status = '0'
+        order by create_time desc
+    </select>
+
+    <select id="countMallCartByUserId" parameterType="Long" resultType="int">
+        select sum(cart_num) from mall_cart
+        where user_id = #{userId} and del_flag = '0' and status = '0'
+    </select>
+
+    <insert id="insertMallCart" parameterType="MallCart" useGeneratedKeys="true" keyProperty="cartId">
+        insert into mall_cart
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="userId != null">user_id,</if>
+            <if test="productId != null">product_id,</if>
+            <if test="cartNum != null">cart_num,</if>
+            <if test="productPrice != null">product_price,</if>
+            <if test="productName != null">product_name,</if>
+            <if test="productImage != null">product_image,</if>
+            <if test="sku != null">sku,</if>
+            <if test="isChecked != null">is_checked,</if>
+            <if test="status != null">status,</if>
+            <if test="delFlag != null">del_flag,</if>
+            <if test="createBy != null">create_by,</if>
+            <if test="createTime != null">create_time,</if>
+            <if test="updateBy != null">update_by,</if>
+            <if test="updateTime != null">update_time,</if>
+            <if test="remark != null">remark,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="userId != null">#{userId},</if>
+            <if test="productId != null">#{productId},</if>
+            <if test="cartNum != null">#{cartNum},</if>
+            <if test="productPrice != null">#{productPrice},</if>
+            <if test="productName != null">#{productName},</if>
+            <if test="productImage != null">#{productImage},</if>
+            <if test="sku != null">#{sku},</if>
+            <if test="isChecked != null">#{isChecked},</if>
+            <if test="status != null">#{status},</if>
+            <if test="delFlag != null">#{delFlag},</if>
+            <if test="createBy != null">#{createBy},</if>
+            <if test="createTime != null">#{createTime},</if>
+            <if test="updateBy != null">#{updateBy},</if>
+            <if test="updateTime != null">#{updateTime},</if>
+            <if test="remark != null">#{remark},</if>
+         </trim>
+    </insert>
+
+    <update id="updateMallCart" parameterType="MallCart">
+        update mall_cart
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="userId != null">user_id = #{userId},</if>
+            <if test="productId != null">product_id = #{productId},</if>
+            <if test="cartNum != null">cart_num = #{cartNum},</if>
+            <if test="productPrice != null">product_price = #{productPrice},</if>
+            <if test="productName != null">product_name = #{productName},</if>
+            <if test="productImage != null">product_image = #{productImage},</if>
+            <if test="sku != null">sku = #{sku},</if>
+            <if test="isChecked != null">is_checked = #{isChecked},</if>
+            <if test="status != null">status = #{status},</if>
+            <if test="delFlag != null">del_flag = #{delFlag},</if>
+            <if test="createBy != null">create_by = #{createBy},</if>
+            <if test="createTime != null">create_time = #{createTime},</if>
+            <if test="updateBy != null">update_by = #{updateBy},</if>
+            <if test="updateTime != null">update_time = #{updateTime},</if>
+            <if test="remark != null">remark = #{remark},</if>
+        </trim>
+        where cart_id = #{cartId}
+    </update>
+
+    <update id="updateMallCartChecked" parameterType="MallCart">
+        update mall_cart
+        set is_checked = #{isChecked}
+        <where>
+            <if test="cartId != null">and cart_id = #{cartId}</if>
+            <if test="userId != null">and user_id = #{userId}</if>
+        </where>
+    </update>
+
+    <delete id="deleteMallCartByCartId" parameterType="Long">
+        update mall_cart set del_flag = '2' where cart_id = #{cartId}
+    </delete>
+
+    <delete id="deleteMallCartByCartIds" parameterType="String">
+        update mall_cart set del_flag = '2' where cart_id in 
+        <foreach item="cartId" collection="array" open="(" separator="," close=")">
+            #{cartId}
+        </foreach>
+    </delete>
+
+    <delete id="deleteMallCartByUserId" parameterType="Long">
+        update mall_cart set del_flag = '2' where user_id = #{userId}
+    </delete>
+</mapper>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.mall.mapper.EbStoreProductReplyMapper">
+    
+    <resultMap type="EbStoreProductReply" id="EbStoreProductReplyResult">
+        <result property="id"    column="id"    />
+        <result property="productId"    column="product_id"    />
+        <result property="userId"    column="user_id"    />
+        <result property="productScore"    column="product_score"    />
+        <result property="serviceScore"    column="service_score"    />
+        <result property="conformityScore"    column="conformity_score"    />
+        <result property="serviceAttitudeScore"    column="service_attitude_score"    />
+        <result property="deliverySpeedScore"    column="delivery_speed_score"    />
+        <result property="comment"    column="comment"    />
+        <result property="images"    column="images"    />
+        <result property="createTime"    column="create_time"    />
+        <result property="updateTime"    column="update_time"    />
+        <result property="sku"    column="sku"    />
+    </resultMap>
+
+    <sql id="selectEbStoreProductReplyVo">
+        select id, product_id, user_id, product_score, service_score, conformity_score, service_attitude_score, delivery_speed_score, comment, images, create_time, update_time, sku from eb_store_product_reply
+    </sql>
+
+    <select id="selectEbStoreProductReplyList" parameterType="EbStoreProductReply" resultMap="EbStoreProductReplyResult">
+        <include refid="selectEbStoreProductReplyVo"/>
+        <where>  
+            <if test="productId != null and productId != 0"> and product_id = #{productId}</if>
+            <if test="userId != null and userId != 0"> and user_id = #{userId}</if>
+            <if test="productScore != null "> and product_score = #{productScore}</if>
+            <if test="serviceScore != null "> and service_score = #{serviceScore}</if>
+            <if test="comment != null  and comment != ''"> and comment = #{comment}</if>
+            <if test="sku != null  and sku != ''"> and sku = #{sku}</if>
+        </where>
+    </select>
+    
+    <select id="selectEbStoreProductReplyById" parameterType="Long" resultMap="EbStoreProductReplyResult">
+        <include refid="selectEbStoreProductReplyVo"/>
+        where id = #{id}
+    </select>
+
+    <insert id="insertEbStoreProductReply" parameterType="EbStoreProductReply" useGeneratedKeys="true" keyProperty="id">
+        insert into eb_store_product_reply
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="productId != null">product_id,</if>
+            <if test="userId != null">user_id,</if>
+            <if test="productScore != null">product_score,</if>
+            <if test="serviceScore != null">service_score,</if>
+            <if test="conformityScore != null">conformity_score,</if>
+            <if test="serviceAttitudeScore != null">service_attitude_score,</if>
+            <if test="deliverySpeedScore != null">delivery_speed_score,</if>
+            <if test="comment != null and comment != ''">comment,</if>
+            <if test="images != null and images != ''">images,</if>
+            <if test="createTime != null">create_time,</if>
+            <if test="updateTime != null">update_time,</if>
+            <if test="sku != null and sku != ''">sku,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="productId != null">#{productId},</if>
+            <if test="userId != null">#{userId},</if>
+            <if test="productScore != null">#{productScore},</if>
+            <if test="serviceScore != null">#{serviceScore},</if>
+            <if test="conformityScore != null">#{conformityScore},</if>
+            <if test="serviceAttitudeScore != null">#{serviceAttitudeScore},</if>
+            <if test="deliverySpeedScore != null">#{deliverySpeedScore},</if>
+            <if test="comment != null and comment != ''">#{comment},</if>
+            <if test="images != null and images != ''">#{images},</if>
+            <if test="createTime != null">#{createTime},</if>
+            <if test="updateTime != null">#{updateTime},</if>
+            <if test="sku != null and sku != ''">#{sku},</if>
+         </trim>
+    </insert>
+
+    <update id="updateEbStoreProductReply" parameterType="EbStoreProductReply">
+        update eb_store_product_reply
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="productId != null">product_id = #{productId},</if>
+            <if test="userId != null">user_id = #{userId},</if>
+            <if test="productScore != null">product_score = #{productScore},</if>
+            <if test="serviceScore != null">service_score = #{serviceScore},</if>
+            <if test="conformityScore != null">conformity_score = #{conformityScore},</if>
+            <if test="serviceAttitudeScore != null">service_attitude_score = #{serviceAttitudeScore},</if>
+            <if test="deliverySpeedScore != null">delivery_speed_score = #{deliverySpeedScore},</if>
+            <if test="comment != null and comment != ''">comment = #{comment},</if>
+            <if test="images != null and images != ''">images = #{images},</if>
+            <if test="createTime != null">create_time = #{createTime},</if>
+            <if test="updateTime != null">update_time = #{updateTime},</if>
+            <if test="sku != null and sku != ''">sku = #{sku},</if>
+        </trim>
+        where id = #{id}
+    </update>
+
+    <delete id="deleteEbStoreProductReplyById" parameterType="Long">
+        delete from eb_store_product_reply where id = #{id}
+    </delete>
+
+    <delete id="deleteEbStoreProductReplyByIds" parameterType="String">
+        delete from eb_store_product_reply where id in 
+        <foreach item="id" collection="array" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+</mapper>

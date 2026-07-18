@@ -1,0 +1,104 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "商品分类"
+			}
+		},
+		{
+			"path": "pages/news/index",
+			"style": {
+				"navigationBarTitleText": "新闻"
+			}
+		},
+		{
+			"path": "pages/product/index",
+			"style": {
+				"navigationBarTitleText": "商品"
+			}
+		},
+		{
+			"path": "pages/banner/index",
+			"style": {
+				"navigationBarTitleText": "轮播图"
+			}
+		},
+		{
+			"path": "pages/order/index",
+			"style": {
+				"navigationBarTitleText": "订单列表"
+			}
+		},
+		{
+			"path": "pages/reply/reply",
+			"style": {
+				"navigationBarTitleText": "商品评价"
+			}
+		},
+		{
+			"path": "pages/reply/addreply",
+			"style": {
+				"navigationBarTitleText": "添加评价"
+			}
+		},
+		{
+			"path": "pages/reply/editReply",
+			"style": {
+				"navigationBarTitleText": "修改评价"
+			}
+		},
+		{
+			"path": "pages/address/address",
+			"style": {
+				"navigationBarTitleText": "用户地址"
+			}
+		},
+		{
+			"path": "pages/address/addaddress",
+			"style": {
+				"navigationBarTitleText": "添加地址"
+			}
+		},
+		{
+			"path": "pages/address/editAddress",
+			"style": {
+				"navigationBarTitleText": "修改地址"
+			}
+		}
+	],
+	
+	"tabBar": {
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"text": "分类"
+			},
+			{
+				"pagePath": "pages/product/index",
+				"text": "商品"
+			},
+			{
+				"pagePath": "pages/reply/reply",
+				"text": "评价"
+			},
+			{
+				"pagePath": "pages/news/index",
+				"text": "新闻"
+			},
+			{
+				"pagePath": "pages/address/address",
+				"text": "地址"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"app-plus": {
+			"background": "#efeff4"
+		}
+	}
+}

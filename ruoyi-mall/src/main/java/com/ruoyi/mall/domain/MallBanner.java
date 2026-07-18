@@ -1,0 +1,131 @@
+package com.ruoyi.mall.domain;
+
+import org.apache.commons.lang3.builder.ToStringBuilder;
+import org.apache.commons.lang3.builder.ToStringStyle;
+import com.ruoyi.common.annotation.Excel;
+import com.ruoyi.common.core.domain.BaseEntity;
+
+/**
+ * 轮播图对象 mall_banner
+ * 
+ * @author ruoyi
+ * @date 2026-07-07
+ */
+public class MallBanner extends BaseEntity
+{
+    private static final long serialVersionUID = 1L;
+
+    /** 轮播ID */
+    private Long bannerId;
+
+    /** 轮播标题 */
+    @Excel(name = "轮播标题")
+    private String bannerTitle;
+
+    /** 轮播图片地址 */
+    @Excel(name = "轮播图片地址")
+    private String bannerImage;
+
+    /** 跳转地址（商品ID或外链，可空） */
+    @Excel(name = "跳转地址", readConverterExp = "商=品ID或外链，可空")
+    private String bannerUrl;
+
+    /** 排序 */
+    @Excel(name = "排序")
+    private Long sortOrder;
+
+    /** 状态（0正常 1停用） */
+    @Excel(name = "状态", readConverterExp = "0=正常,1=停用")
+    private String status;
+
+    /** 删除标志（0代表存在 2代表删除） */
+    private String delFlag;
+
+    public void setBannerId(Long bannerId) 
+    {
+        this.bannerId = bannerId;
+    }
+
+    public Long getBannerId() 
+    {
+        return bannerId;
+    }
+
+    public void setBannerTitle(String bannerTitle) 
+    {
+        this.bannerTitle = bannerTitle;
+    }
+
+    public String getBannerTitle() 
+    {
+        return bannerTitle;
+    }
+
+    public void setBannerImage(String bannerImage) 
+    {
+        this.bannerImage = bannerImage;
+    }
+
+    public String getBannerImage() 
+    {
+        return bannerImage;
+    }
+
+    public void setBannerUrl(String bannerUrl) 
+    {
+        this.bannerUrl = bannerUrl;
+    }
+
+    public String getBannerUrl() 
+    {
+        return bannerUrl;
+    }
+
+    public void setSortOrder(Long sortOrder) 
+    {
+        this.sortOrder = sortOrder;
+    }
+
+    public Long getSortOrder() 
+    {
+        return sortOrder;
+    }
+
+    public void setStatus(String status) 
+    {
+        this.status = status;
+    }
+
+    public String getStatus() 
+    {
+        return status;
+    }
+
+    public void setDelFlag(String delFlag) 
+    {
+        this.delFlag = delFlag;
+    }
+
+    public String getDelFlag() 
+    {
+        return delFlag;
+    }
+
+    @Override
+    public String toString() {
+        return new ToStringBuilder(this,ToStringStyle.MULTI_LINE_STYLE)
+            .append("bannerId", getBannerId())
+            .append("bannerTitle", getBannerTitle())
+            .append("bannerImage", getBannerImage())
+            .append("bannerUrl", getBannerUrl())
+            .append("sortOrder", getSortOrder())
+            .append("status", getStatus())
+            .append("delFlag", getDelFlag())
+            .append("createBy", getCreateBy())
+            .append("createTime", getCreateTime())
+            .append("updateBy", getUpdateBy())
+            .append("updateTime", getUpdateTime())
+            .append("remark", getRemark())
+            .toString();
+    }
+}

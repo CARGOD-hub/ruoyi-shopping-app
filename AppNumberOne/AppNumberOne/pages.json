@@ -1,0 +1,164 @@
+{
+	"pages": [
+	{
+		"path": "denglu/index",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "会员登录",
+			"app-plus": {
+				"titleNView": false,
+				"bounce": "none",
+				"softinputMode": "adjustResize",
+				"popGesture": "close"
+			}
+		}
+	},
+	{
+		"path": "pages/MainPage/MainPage",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "主页"
+		}
+	},
+	{
+		"path": "pages/MinePage/MinePage",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "我的"
+		}
+	},
+	{
+		"path": "pages/categoryPage/categoryPage",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "分类"
+		}
+	},
+	{
+		"path": "pages/orderPage/orderPage",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "订单"
+		}
+	},
+	{
+		"path": "pages/cartPage/cartPage",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "购物车"
+		}
+	},
+	{
+		"path": "pages/addressPage/addressPage",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "我的地址"
+		}
+	},
+	{
+		"path": "pages/addressPage/addressDetail",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "地址详情"
+		}
+	},
+	{
+		"path": "pages/addressPage/addressEdit",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "修改地址"
+		}
+	},
+	{
+		"path": "pages/productDetail/productDetail",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "商品详情"
+		}
+	},
+	{
+		"path": "denglu/register",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "会员注册",
+			"app-plus": {
+				"titleNView": false,
+				"bounce": "none",
+				"softinputMode": "adjustResize",
+				"popGesture": "close"
+			}
+		}
+	},
+	{
+		"path": "denglu/agreement",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "服务协议",
+			"app-plus": {
+				"titleNView": false,
+				"bounce": "none"
+			}
+		}
+	},
+	{
+		"path": "denglu/privacy",
+		"style": {
+			"navigationStyle": "custom",
+			"navigationBarTitleText": "隐私政策",
+			"app-plus": {
+				"titleNView": false,
+				"bounce": "none"
+			}
+		}
+	},
+	{
+		"path": "pages/reply/reply",
+		"style": {
+			"navigationBarTitleText": "商品评价"
+		}
+	},
+	{
+		"path": "pages/reply/addreply",
+		"style": {
+			"navigationBarTitleText": "写评价"
+		}
+	}
+],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "颐安健康",
+		"navigationBarBackgroundColor": "#0081ff",
+		"backgroundColor": "#F8F8F8",
+		"app-plus": {
+			"background": "#ffffff",
+			"titleNView": false
+		}
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#0bbbef",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+			"pagePath": "pages/MainPage/MainPage",
+			"iconPath": "static/image/tabbar1.png",
+			"selectedIconPath": "static/image/tabbar1-1.png",
+			"text": "主页"
+		}, {
+			"pagePath": "pages/categoryPage/categoryPage",
+			"iconPath": "static/image/tabbar2.png",
+			"selectedIconPath": "static/image/tabbar2-1.png",
+			"text": "分类"
+		}, {
+			"pagePath": "pages/cartPage/cartPage",
+			"iconPath": "static/image/tabbar3.png",
+			"selectedIconPath": "static/image/tabbar3-1.png",
+			"text": "购物车"
+		}, {
+			"pagePath": "pages/MinePage/MinePage",
+			"iconPath": "static/image/tabbar4.png",
+			"selectedIconPath": "static/image/tabbar4-1.png",
+			"text": "我的"
+		}]
+	}
+}

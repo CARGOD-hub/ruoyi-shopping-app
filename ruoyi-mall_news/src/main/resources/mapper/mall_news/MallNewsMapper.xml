@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.news.mapper.MallNewsMapper">
+    
+    <resultMap type="MallNews" id="MallNewsResult">
+        <result property="newsId"    column="news_id"    />
+        <result property="newsTitle"    column="news_title"    />
+        <result property="newsImage"    column="news_image"    />
+        <result property="newsSummary"    column="news_summary"    />
+        <result property="newsContent"    column="news_content"    />
+        <result property="author"    column="author"    />
+        <result property="sortOrder"    column="sort_order"    />
+        <result property="status"    column="status"    />
+        <result property="delFlag"    column="del_flag"    />
+        <result property="createBy"    column="create_by"    />
+        <result property="createTime"    column="create_time"    />
+        <result property="updateBy"    column="update_by"    />
+        <result property="updateTime"    column="update_time"    />
+        <result property="remark"    column="remark"    />
+    </resultMap>
+
+    <sql id="selectMallNewsVo">
+        select news_id, news_title, news_image, news_summary, news_content, author, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_news
+    </sql>
+
+    <select id="selectMallNewsList" parameterType="MallNews" resultMap="MallNewsResult">
+        <include refid="selectMallNewsVo"/>
+        <where>  
+            <if test="newsTitle != null  and newsTitle != ''"> and news_title = #{newsTitle}</if>
+            <if test="newsImage != null  and newsImage != ''"> and news_image = #{newsImage}</if>
+            <if test="newsSummary != null  and newsSummary != ''"> and news_summary = #{newsSummary}</if>
+            <if test="newsContent != null  and newsContent != ''"> and news_content = #{newsContent}</if>
+            <if test="author != null  and author != ''"> and author = #{author}</if>
+            <if test="sortOrder != null "> and sort_order = #{sortOrder}</if>
+            <if test="status != null  and status != ''"> and status = #{status}</if>
+        </where>
+    </select>
+    
+    <select id="selectMallNewsByNewsId" parameterType="Long" resultMap="MallNewsResult">
+        <include refid="selectMallNewsVo"/>
+        where news_id = #{newsId}
+    </select>
+
+    <insert id="insertMallNews" parameterType="MallNews" useGeneratedKeys="true" keyProperty="newsId">
+        insert into mall_news
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="newsTitle != null">news_title,</if>
+            <if test="newsImage != null">news_image,</if>
+            <if test="newsSummary != null">news_summary,</if>
+            <if test="newsContent != null">news_content,</if>
+            <if test="author != null">author,</if>
+            <if test="sortOrder != null">sort_order,</if>
+            <if test="status != null">status,</if>
+            <if test="delFlag != null">del_flag,</if>
+            <if test="createBy != null">create_by,</if>
+            <if test="createTime != null">create_time,</if>
+            <if test="updateBy != null">update_by,</if>
+            <if test="updateTime != null">update_time,</if>
+            <if test="remark != null">remark,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="newsTitle != null">#{newsTitle},</if>
+            <if test="newsImage != null">#{newsImage},</if>
+            <if test="newsSummary != null">#{newsSummary},</if>
+            <if test="newsContent != null">#{newsContent},</if>
+            <if test="author != null">#{author},</if>
+            <if test="sortOrder != null">#{sortOrder},</if>
+            <if test="status != null">#{status},</if>
+            <if test="delFlag != null">#{delFlag},</if>
+            <if test="createBy != null">#{createBy},</if>
+            <if test="createTime != null">#{createTime},</if>
+            <if test="updateBy != null">#{updateBy},</if>
+            <if test="updateTime != null">#{updateTime},</if>
+            <if test="remark != null">#{remark},</if>
+         </trim>
+    </insert>
+
+    <update id="updateMallNews" parameterType="MallNews">
+        update mall_news
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="newsTitle != null">news_title = #{newsTitle},</if>
+            <if test="newsImage != null">news_image = #{newsImage},</if>
+            <if test="newsSummary != null">news_summary = #{newsSummary},</if>
+            <if test="newsContent != null">news_content = #{newsContent},</if>
+            <if test="author != null">author = #{author},</if>
+            <if test="sortOrder != null">sort_order = #{sortOrder},</if>
+            <if test="status != null">status = #{status},</if>
+            <if test="delFlag != null">del_flag = #{delFlag},</if>
+            <if test="createBy != null">create_by = #{createBy},</if>
+            <if test="createTime != null">create_time = #{createTime},</if>
+            <if test="updateBy != null">update_by = #{updateBy},</if>
+            <if test="updateTime != null">update_time = #{updateTime},</if>
+            <if test="remark != null">remark = #{remark},</if>
+        </trim>
+        where news_id = #{newsId}
+    </update>
+
+    <delete id="deleteMallNewsByNewsId" parameterType="Long">
+        delete from mall_news where news_id = #{newsId}
+    </delete>
+
+    <delete id="deleteMallNewsByNewsIds" parameterType="String">
+        delete from mall_news where news_id in 
+        <foreach item="newsId" collection="array" open="(" separator="," close=")">
+            #{newsId}
+        </foreach>
+    </delete>
+</mapper>

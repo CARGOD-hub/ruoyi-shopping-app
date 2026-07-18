@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.product.mapper.MallProductMapper">
+    
+    <resultMap type="MallProduct" id="MallProductResult">
+        <result property="productId"    column="product_id"    />
+        <result property="productName"    column="product_name"    />
+        <result property="productPrice"    column="product_price"    />
+        <result property="productImage"    column="product_image"    />
+        <result property="productStock"    column="product_stock"    />
+        <result property="categoryId"    column="category_id"    />
+        <result property="productDesc"    column="product_desc"    />
+        <result property="sortOrder"    column="sort_order"    />
+        <result property="status"    column="status"    />
+        <result property="delFlag"    column="del_flag"    />
+        <result property="createBy"    column="create_by"    />
+        <result property="createTime"    column="create_time"    />
+        <result property="updateBy"    column="update_by"    />
+        <result property="updateTime"    column="update_time"    />
+        <result property="remark"    column="remark"    />
+    </resultMap>
+
+    <sql id="selectMallProductVo">
+        select product_id, product_name, product_price, product_image, product_stock, category_id, product_desc, sort_order, status, del_flag, create_by, create_time, update_by, update_time, remark from mall_product
+    </sql>
+
+    <select id="selectMallProductList" parameterType="MallProduct" resultMap="MallProductResult">
+        <include refid="selectMallProductVo"/>
+        <where>  
+            <if test="productName != null  and productName != ''"> and product_name like concat('%', #{productName}, '%')</if>
+            <if test="productPrice != null "> and product_price = #{productPrice}</if>
+            <if test="productImage != null  and productImage != ''"> and product_image = #{productImage}</if>
+            <if test="productStock != null "> and product_stock = #{productStock}</if>
+            <if test="categoryId != null "> and category_id = #{categoryId}</if>
+            <if test="productDesc != null  and productDesc != ''"> and product_desc = #{productDesc}</if>
+            <if test="sortOrder != null "> and sort_order = #{sortOrder}</if>
+            <if test="status != null  and status != ''"> and status = #{status}</if>
+        </where>
+    </select>
+    
+    <select id="selectMallProductByProductId" parameterType="Long" resultMap="MallProductResult">
+        <include refid="selectMallProductVo"/>
+        where product_id = #{productId}
+    </select>
+
+    <insert id="insertMallProduct" parameterType="MallProduct" useGeneratedKeys="true" keyProperty="productId">
+        insert into mall_product
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="productName != null">product_name,</if>
+            <if test="productPrice != null">product_price,</if>
+            <if test="productImage != null">product_image,</if>
+            <if test="productStock != null">product_stock,</if>
+            <if test="categoryId != null">category_id,</if>
+            <if test="productDesc != null">product_desc,</if>
+            <if test="sortOrder != null">sort_order,</if>
+            <if test="status != null">status,</if>
+            <if test="delFlag != null">del_flag,</if>
+            <if test="createBy != null">create_by,</if>
+            <if test="createTime != null">create_time,</if>
+            <if test="updateBy != null">update_by,</if>
+            <if test="updateTime != null">update_time,</if>
+            <if test="remark != null">remark,</if>
+         </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="productName != null">#{productName},</if>
+            <if test="productPrice != null">#{productPrice},</if>
+            <if test="productImage != null">#{productImage},</if>
+            <if test="productStock != null">#{productStock},</if>
+            <if test="categoryId != null">#{categoryId},</if>
+            <if test="productDesc != null">#{productDesc},</if>
+            <if test="sortOrder != null">#{sortOrder},</if>
+            <if test="status != null">#{status},</if>
+            <if test="delFlag != null">#{delFlag},</if>
+            <if test="createBy != null">#{createBy},</if>
+            <if test="createTime != null">#{createTime},</if>
+            <if test="updateBy != null">#{updateBy},</if>
+            <if test="updateTime != null">#{updateTime},</if>
+            <if test="remark != null">#{remark},</if>
+         </trim>
+    </insert>
+
+    <update id="updateMallProduct" parameterType="MallProduct">
+        update mall_product
+        <trim prefix="SET" suffixOverrides=",">
+            <if test="productName != null">product_name = #{productName},</if>
+            <if test="productPrice != null">product_price = #{productPrice},</if>
+            <if test="productImage != null">product_image = #{productImage},</if>
+            <if test="productStock != null">product_stock = #{productStock},</if>
+            <if test="categoryId != null">category_id = #{categoryId},</if>
+            <if test="productDesc != null">product_desc = #{productDesc},</if>
+            <if test="sortOrder != null">sort_order = #{sortOrder},</if>
+            <if test="status != null">status = #{status},</if>
+            <if test="delFlag != null">del_flag = #{delFlag},</if>
+            <if test="createBy != null">create_by = #{createBy},</if>
+            <if test="createTime != null">create_time = #{createTime},</if>
+            <if test="updateBy != null">update_by = #{updateBy},</if>
+            <if test="updateTime != null">update_time = #{updateTime},</if>
+            <if test="remark != null">remark = #{remark},</if>
+        </trim>
+        where product_id = #{productId}
+    </update>
+
+    <delete id="deleteMallProductByProductId" parameterType="Long">
+        delete from mall_product where product_id = #{productId}
+    </delete>
+
+    <delete id="deleteMallProductByProductIds" parameterType="String">
+        delete from mall_product where product_id in 
+        <foreach item="productId" collection="array" open="(" separator="," close=")">
+            #{productId}
+        </foreach>
+    </delete>
+</mapper>

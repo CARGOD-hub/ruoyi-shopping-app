@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.ruoyi.mall.mapper.MallUserMapper">
+
+    <resultMap type="MallUser" id="MallUserResult">
+        <result property="userId" column="user_id"/>
+        <result property="phone" column="phone"/>
+        <result property="nickname" column="nickname"/>
+        <result property="password" column="password"/>
+        <result property="status" column="status"/>
+        <result property="delFlag" column="del_flag"/>
+        <result property="createTime" column="create_time"/>
+        <result property="updateTime" column="update_time"/>
+        <result property="remark" column="remark"/>
+    </resultMap>
+
+    <sql id="selectMallUserVo">
+        select user_id, phone, nickname, password, status, del_flag, create_time, update_time, remark
+        from mall_user
+    </sql>
+
+    <select id="selectMallUserByUserId" parameterType="Long" resultMap="MallUserResult">
+        <include refid="selectMallUserVo"/>
+        where user_id = #{userId} and del_flag = '0'
+    </select>
+
+    <select id="selectMallUserByPhone" parameterType="String" resultMap="MallUserResult">
+        <include refid="selectMallUserVo"/>
+        where phone = #{phone} and del_flag = '0'
+    </select>
+
+    <insert id="insertMallUser" parameterType="MallUser" useGeneratedKeys="true" keyProperty="userId">
+        insert into mall_user
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="phone != null and phone != ''">phone,</if>
+            <if test="nickname != null and nickname != ''">nickname,</if>
+            <if test="password != null and password != ''">password,</if>
+            <if test="status != null and status != ''">status,</if>
+            <if test="delFlag != null and delFlag != ''">del_flag,</if>
+            <if test="createTime != null">create_time,</if>
+            <if test="remark != null">remark,</if>
+        </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="phone != null and phone != ''">#{phone},</if>
+            <if test="nickname != null and nickname != ''">#{nickname},</if>
+            <if test="password != null and password != ''">#{password},</if>
+            <if test="status != null and status != ''">#{status},</if>
+            <if test="delFlag != null and delFlag != ''">#{delFlag},</if>
+            <if test="createTime != null">#{createTime},</if>
+            <if test="remark != null">#{remark},</if>
+        </trim>
+    </insert>
+</mapper>
